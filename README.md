@@ -1,109 +1,117 @@
-# 👋 Park Seo Hyun
+# 👋 Hi, I'm Park Seo Hyun
 
-**AI Researcher | Autonomous Driving & Efficient Perception Systems**  
-Soongsil University, AI Convergence Department
+**Undergraduate AI Researcher at VIP Lab, Soongsil University**
 
----
+🚗 Autonomous Driving • 👁️ Computer Vision • 🤖 Efficient AI
 
-## 🔬 About Me
-
-Undergraduate AI Researcher at **VIP Lab**, specializing in **efficient multimodal perception for autonomous driving**.
-
-**Research Journey**  
-Started with **Robotics Control** (ROS2, F1TENTH) and pivoted to **Computer Vision**, inspired by the industry shift toward camera-centric systems. Currently focused on **Model Optimization** (Pruning, Quantization) to deploy high-performance perception AI on resource-constrained edge devices.
-
-> **Academic Excellence**: GPA **4.42 / 4.5** (Ranked 1st in Dept. up to 2-1 semester)
+Interested in developing efficient perception systems for autonomous driving.
 
 ---
 
 ## 🚀 Current Work
 
-**VIP Lab, Soongsil University** (Jan 2026 - Present)  
-_Undergraduate Research Intern | NEIT-AX Winter Internship Program_
+### VIP Lab, Soongsil University
+**Undergraduate Researcher** *(Jan. 2026 – Present)*
 
-### 📌 Project: Efficient Multimodal Perception for Autonomous Driving
-**Status**: 🔄 In Progress (Jan - Mar 2026)
+Conducting research on perception systems and efficient deep learning for autonomous driving.
 
-Developing a lightweight perception system by integrating **YOLO-CLIP** models and utilizing **Cosmos-generated synthetic data** in **CARLA** simulation.
+---
 
-**Key Components**:
+### NEIT-AX
+**Summer Internship Program** *(Jul. 2026 – Present)*
 
-- ⚡ **Lightweight Multimodal AI**: Pruning YOLOv8 & integrating CLIP for real-time context understanding
-- 🌌 **Generative Data Pipeline**: Augmenting training datasets using **NVIDIA Cosmos** (World Model)
-- 🚗 **Simulation & Validation**: System testing and verification within **CARLA** environments
+Working on AI research and development projects.
 
-**Tech Stack**: Python, PyTorch, YOLOv8, CLIP, NVIDIA Cosmos, CARLA  
-**Project Repository**: [Coming soon]
+---
+
+## 💼 Previous Experience
+
+### NEIT-AX
+**Winter Internship Program** *(Jan. 2026 – Feb. 2026)*
+
+- Conducted quantitative analysis of **Chain of Causation (CoC) consistency** in the **Alpamayo-R1** reasoning model.
 
 ---
 
 ## 💻 Tech Stack
 
-<div align="center">
+### Languages
 
-**Languages & Tools**  
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-**AI & Computer Vision**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Ultralytics](https://img.shields.io/badge/Ultralytics-0052CC?style=flat-square&logo=ultralytics&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+### AI & Computer Vision
 
-**Robotics & Simulation**  
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white) ![CARLA](https://img.shields.io/badge/CARLA-000000?style=flat-square&logo=carla&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-F57728?style=flat-square&logo=gazebo&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
-**Data Science**  
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white)
+### Robotics & Simulation
 
-</div>
+![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white)
+![CARLA](https://img.shields.io/badge/CARLA-000000?style=flat-square)
+
+### Tools
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
 ## 🏆 Achievements
 
 ### Awards
-- **Code Challenge (AICC2025)** - Best Performance Award (Oct 2025)
-  - *Soongsil AI Convergence Department*
 
-- **2023 Soongsil AI Convergence Contest** - Encouragement Award (Nov 2023)
-  - *AI News Summarization Web Service for Busy Professionals*
+🥈 **AICC Code Challenge 2025**
+- **Best Performance Award**
+- Soongsil University AI Convergence Department
 
+🥉 **ICT Contest 2026 (Spring)**
+- Bronze Medal
+- English Presentation Competition
+
+🏅 **Soongsil AI Convergence Contest 2023**
+- Encouragement Award
 
 ### Certifications
-- **ADSP** (Advanced Data Analytics Semi-Professional) - Sep 2023
 
----
-
-## 📚 Research Interests
-
-- **Autonomous Driving**: Vehicle perception, control, and decision-making
-- **Model Optimization**: Pruning, quantization, knowledge distillation
-- **Computer Vision**: Object detection, semantic segmentation, 3D perception
-- **Multimodal AI**: Vision-language models, multi-sensor fusion
+- **ADSP (Advanced Data Analytics Semi-Professional)**
 
 ---
 
 ## 🎓 Education
 
-**Soongsil University**  
-Bachelor of Science in AI Convergence (Class of 2023, In Progress)
-- **Cumulative GPA**: **4.42 / 4.5** (Rank 1/78)
-  - **2-1 Semester**: 4.45 / 4.5 (Academic Scholarship Expected)
-  - **1-2 Semester**: 4.5 / 4.5 (**Full Academic Scholarship**)
-  - **1-1 Semester**: 4.31 / 4.5 (**Quarter Academic Scholarship**)
+### Soongsil University
+**B.S. in AI Convergence** *(2023 – Present)*
 
-**Goyang Global High School** (2019-2021)
+- **Current Status:** Junior (3rd Year, 1st Semester)
+- **Cumulative GPA:** **4.43 / 4.5**
+- **Overall Rank:** **1 / 151**
+
+### Goyang Global High School
+**Graduated** *(2019 – 2022)*
+
+---
+
+## 🔬 Research Interests
+
+- Autonomous Driving
+- Computer Vision
+- 3D Perception
+- Efficient Deep Learning
+- Multimodal AI
 
 ---
 
 ## 📫 Contact
 
-- 📧 **Email**: [rpstss@naver.com](mailto:rpstss@naver.com)
-- 🔗 **GitHub**: [@rpstss](https://github.com/rpstss)
-- 📍 **Location**: Goyang, Gyeonggi-do, South Korea
+📧 **Email**  
+rpstss@naver.com
+
+💻 **GitHub**  
+https://github.com/rpstss
 
 ---
 
-<div align="center">
-
-**"Constantly learning. Building the future of autonomous driving."** 🤖
-
-</div>
+> *Learning every day. Building AI for autonomous driving.*
